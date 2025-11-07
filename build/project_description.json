@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "hp_i2c_master_slave",
-    "project_version":    "1",
+    "project_version":    "7c07651-dirty",
     "project_path":       "C:/Users/LENOVO/Documents/ESPIDF/hp_i2c_master_slave",
     "idf_path":           "C:/Users/LENOVO/esp/v5.5.1/esp-idf",
     "build_dir":          "C:/Users/LENOVO/Documents/ESPIDF/hp_i2c_master_slave/build",
@@ -1240,7 +1240,7 @@
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "C:/Users/LENOVO/Documents/ESPIDF/hp_i2c_master_slave/build/esp-idf/main/libmain.a",
-            "sources": [ "C:/Users/LENOVO/Documents/ESPIDF/hp_i2c_master_slave/main/masters.c" ],
+            "sources": [ "C:/Users/LENOVO/Documents/ESPIDF/hp_i2c_master_slave/main/slaves.c" ],
             "include_dirs": [ "." ]
         },
         "mbedtls": {
